@@ -2,7 +2,7 @@
 
 UI/UX、演示稿、海报、图表、插画与图像提示词。
 
-共 9 个。
+共 10 个。
 
 | 技能 | 说明 |
 | --- | --- |
@@ -15,6 +15,7 @@ UI/UX、演示稿、海报、图表、插画与图像提示词。
 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 面向AI编码助手的图表设计Skill，提供42种编辑级图表与自包含HTML输出 |
 | [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | Agent技能生成机器与复杂系统的交互式等距插图，支持SVG与WebGL效果 |
 | [YouMind-OpenLab/ai-image-prompts-skill](https://github.com/YouMind-OpenLab/ai-image-prompts-skill) | AI图像生成提示词Skill库，万条分类提示词支持主流绘图模型 |
+| [irise-studio/ojo-plugin](https://github.com/irise-studio/ojo-plugin) | 把 OJO 设计工作流接进 Codex 的插件，先定设计与交互，再让 Agent 写代码 |
 
 ---
 

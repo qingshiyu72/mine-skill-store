@@ -2,7 +2,7 @@
 
 小说、短剧、公文、解释性写作，以及去 AI 味、调整输出风格。
 
-共 6 个。
+共 7 个。
 
 | 技能 | 说明 |
 | --- | --- |
@@ -12,6 +12,7 @@
 | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | ADHD友好输出技能，让编码代理直接给出答案避免冗长 |
 | [lixiaoxiao9888-create/manju-laoli-skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | AIGC短剧创作全流程技能包，含剧本分镜投喂提示词与质检，适配Coze等平台 |
 | [dexhunter/seedance2-skill](https://github.com/dexhunter/seedance2-skill) | Seedance 2.0视频生成提示词创作技能，帮助生成高质量视频描述文本 |
+| [asass-11/axu-novel](https://github.com/asass-11/axu-novel) | 阿序 AI 长篇小说工作流，覆盖开书、大纲、逐章写作到完本 |
 
 ---
 
